@@ -1,7 +1,7 @@
 // --- Draw health hearts ---
-var heart_x = 16;   // starting x position
-var heart_y = 16;   // starting y position
-var hp_left = hp;   // copy of current HP
+var heart_x = 16;   
+var heart_y = 16;   
+var hp_left = hp;  
 
 for (var i = 0; i < hearts; i++) {
     var frame;
@@ -20,5 +20,5 @@ for (var i = 0; i < hearts; i++) {
 
     draw_sprite(s_heart, frame, heart_x + (i * 20), heart_y);
     hp_left -= 4;
-    if (hp_left < 0) hp_left = 0; // stop negative hp
+    if (hp_left < 0) hp_left = 0; 
 }

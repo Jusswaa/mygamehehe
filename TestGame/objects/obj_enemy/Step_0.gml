@@ -33,9 +33,9 @@ if (player != noone) {
     if (place_meeting(x, y, obj_player)) {
         with (player) {
             if (!invincible) { 
-                hp -= 1;                  // ✅ take 1 damage only
-                invincible = true;        // turn on i-frames
-                inv_timer = 30;           // ~0.5 seconds invincibility
+                hp -= .3;                  
+                invincible = true;       
+                inv_timer = 30;           
             }
         }
     }

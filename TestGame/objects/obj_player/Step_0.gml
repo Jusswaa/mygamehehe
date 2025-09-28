@@ -29,7 +29,7 @@ if (!attacking) {
 if (keyboard_check_pressed(ord("Z")) && !attacking && attack_timer <= 0) {
     attacking = true;
     image_speed = 1.2;
-    attack_timer = 20; // cooldown (about 0.3 sec)
+    attack_timer = 20; 
 
     var scale = 3;
 
@@ -102,6 +102,11 @@ if (invincible) {
 
 // --- Death check ---
 if (hp <= 0) {
-    show_message("You Died!");
-    instance_destroy();
+    var choice = show_question("You Died! Play again?");
+    
+    if (choice) {
+        room_restart(); 
+    } else {
+        game_end(); 
+    }
 }
